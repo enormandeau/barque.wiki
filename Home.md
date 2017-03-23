@@ -1,1 +1,1 @@
-.
+Flirting with the idea of using a Wiki for the documentation.
